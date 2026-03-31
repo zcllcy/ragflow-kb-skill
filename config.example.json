@@ -1,0 +1,18 @@
+{
+  "api_key": "your-ragflow-api-key-here",
+  "host": "http://your-ragflow-host",
+  "port": "80",
+  "assistants": {
+    "default": {
+      "chat_id": "your-knowledge-base-chat-id",
+      "name": "Default KB",
+      "description": "Default knowledge base for general queries"
+    },
+    "alternative": {
+      "chat_id": "another-knowledge-base-chat-id",
+      "name": "Alternative KB",
+      "description": "Alternative knowledge base for specialized queries"
+    }
+  },
+  "default_assistant": "default"
+}
